@@ -4,12 +4,6 @@ End-to-end Probability of Default (PD) modeling pipeline built on anonymised ret
 
 ---
 
-## 📓 Project Notebook Access
-
-* 🚀 **[Run Notebook in Google Colab](https://colab.research.google.com/github/puravi-predicts/credit-risk-scorecard-validation/blob/main/notebooks/credit_risk_scorecard_pd_model.ipynb)**
-
----
-
 ## 1. Business Problem
 
 A retail lender needs to proactively identify customers likely to default on credit obligations (`Bad_label = 1`) so it can act early — reducing credit limits, tightening collections, or increasing monitoring — before losses occur.
