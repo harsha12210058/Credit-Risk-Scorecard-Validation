@@ -90,22 +90,22 @@ Champion/challenger framework, ADASYN & Borderline-SMOTE sampling comparison, bo
 #### 1. Model Benchmarking & Champion Selection
 Compared performance across 16 candidate architectures spanning linear, kernel, tree, boosting, deep learning, and ensemble families (Logistic Regression, Random Forest, LightGBM, TabNet, ANN, XGBoost, and more — full table below).
 ![Model Performance Comparison](results/model_comparison.png)
-* [🔍 View High-Resolution Chart](https://raw.githubusercontent.com/puravi-predicts/credit-risk-scorecard-validation/main/results/model_comparison.png)
+
 
 #### 2. Global Interpretability & SHAP Analysis
 Identified top credit risk drivers using SHAP tree explainers.
 ![SHAP Global Importance](results/shap_summary.png)
-* [🔍 View High-Resolution Chart](https://raw.githubusercontent.com/puravi-predicts/credit-risk-scorecard-validation/main/results/shap_summary.png)
+
 
 #### 3. Scorecard Rank Ordering
 Validated monotonic default rate behavior across risk deciles (Decile 1 to Decile 10).
 ![Decile Analysis](results/decile_rank_order.png)
-* [🔍 View High-Resolution Chart](https://raw.githubusercontent.com/puravi-predicts/credit-risk-scorecard-validation/main/results/decile_rank_order.png)
+
 
 #### 4. Population Stability (PSI) Monitoring
 Verified score distribution consistency between train (reference) and test (current) samples (PSI = 0.0031).
 ![PSI Monitoring](results/psi_ks_monitoring.png)
-* [🔍 View High-Resolution Chart](https://raw.githubusercontent.com/puravi-predicts/credit-risk-scorecard-validation/main/results/psi_ks_monitoring.png)
+
 
 ---
 
@@ -164,20 +164,7 @@ credit-risk-scorecard-validation/
 
 ---
 
-## 7. How to Run
-
-```bash
-git clone https://github.com/puravi-predicts/credit-risk-scorecard-validation.git
-cd credit-risk-scorecard-validation
-pip install -r requirements.txt
-jupyter notebook notebooks/credit_risk_scorecard_pd_model.ipynb
-```
-
-> **Note:** the underlying dataset was provided as part of a structured training case study. Raw data is not redistributed here; the notebook documents the full schema and transformation logic so the pipeline can be reproduced against any similarly-structured bureau dataset.
-
----
-
-## 8. What This Project Demonstrates
+## 7. What This Project Demonstrates
 
 - End-to-end **PD model development lifecycle**, not just a single trained classifier
 - Leak-free preprocessing discipline (train-only fitting, post-split SMOTE)
