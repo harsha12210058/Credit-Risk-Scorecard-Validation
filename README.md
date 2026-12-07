@@ -5,10 +5,7 @@ End-to-end Probability of Default (PD) modeling pipeline built on anonymised ret
 ---
 
 ## 📓 Project Notebook Access
-> ⚠️ **Note on Large Notebook Rendering:** If GitHub takes too long or fails to render the large notebook file (`.ipynb`) directly in your browser, use the interactive nbviewer link below:
 
-* 🔗 **[View Interactive Notebook on nbviewer](https://nbviewer.org/github/puravi-predicts/credit-risk-scorecard-validation/blob/main/notebooks/credit_risk_scorecard_pd_model.ipynb)**
-* 📁 **[View File directly on GitHub](https://github.com/puravi-predicts/credit-risk-scorecard-validation/blob/main/notebooks/credit_risk_scorecard_pd_model.ipynb)**
 * 🚀 **[Run Notebook in Google Colab](https://colab.research.google.com/github/puravi-predicts/credit-risk-scorecard-validation/blob/main/notebooks/credit_risk_scorecard_pd_model.ipynb)**
 
 ---
