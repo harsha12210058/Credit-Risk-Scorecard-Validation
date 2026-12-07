@@ -1,0 +1,38 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints & Cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Client Data Privacy (Excludes all data & spreadsheets)
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.rds
+*.db
+*.sqlite3
+
+# Saved Model Artifacts & Heavy Files
+models/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Environment Variables / Credentials
+.env
+.env.local
